@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MyM Travel & Services | Oficial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="scroll-plane">✈️</div>
+    <div id="cloud-container"></div>
+
+    <a href="https://wa.me/51999888777" class="btn-ws-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <img src="img/logo.png" alt="MyM Travel" class="logo">
+            <div class="cart-trigger" onclick="toggleCart()">
+                <i class="fas fa-suitcase-rolling"></i>
+                <span id="cart-badge">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero takeoff-anim">
+        <div class="hero-content">
+            <h1>Viaja con <span class="gradient-text">Clase Mundial</span></h1>
+            <p>Tu próxima aventura despega en 3, 2, 1...</p>
+        </div>
+    </section>
+
+    <section class="section reveal-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Destinos</h2>
+            <div class="horizontal-scroll" id="destinos-container"></div>
+        </div>
+    </section>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Mi Itinerario</h3>
+            <span class="close-btn" onclick="toggleCart()">×</span>
+        </div>
+        <div id="cart-items" class="cart-body">
+            </div>
+        <div class="cart-footer">
+            <div class="total-line">Total: <span id="cart-total">$0</span></div>
+            <button class="btn-checkout" onclick="checkout()">Confirmar por WhatsApp</button>
+        </div>
+    </div>
+
+    <div id="game-modal" class="modal-overlay">
+        <div class="modal-box">
+            <div id="game-intro">
+                <h2>¡Turbulencia detectada! 🌩️</h2>
+                <p>Esquiva las nubes oscuras para ganar.</p>
+                <button onclick="showGame()" class="btn-play">Despegar</button>
+                <button onclick="closeGameModal()" class="btn-text">Volver a la web</button>
+            </div>
+            <div id="game-active" style="display:none;">
+                <div class="game-stats">Score: <b id="current-score">0</b></div>
+                <div id="game-canvas">
+                    <div id="bird">✈️</div>
+                    </div>
+                <button onclick="closeGameModal()" class="btn-close-game">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
